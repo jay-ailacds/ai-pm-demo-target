@@ -1,0 +1,15 @@
+name: Deploy (Stub)
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deploy stub
+        run: echo "Deployment triggered for tag - this is a demo stub"

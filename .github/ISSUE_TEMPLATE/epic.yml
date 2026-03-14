@@ -1,0 +1,70 @@
+name: Epic
+description: Define a large feature requiring work breakdown
+title: "[Epic]: "
+labels: ["epic"]
+body:
+  - type: textarea
+    id: overview
+    attributes:
+      label: Epic Overview
+      description: High-level description of this epic
+    validations:
+      required: true
+
+  - type: textarea
+    id: business_value
+    attributes:
+      label: Business Value
+      description: Why is this epic important? What outcome does it drive?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What's included and excluded from this epic?
+      placeholder: |
+        **In scope:**
+        - ...
+
+        **Out of scope:**
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: stories
+    attributes:
+      label: User Stories (High-Level)
+      description: Initial user stories that make up this epic
+      placeholder: |
+        - As a [user], I want [action] so that [benefit]
+        - As a [user], I want [action] so that [benefit]
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Epic-Level Acceptance Criteria
+      description: How do we know this epic is complete?
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: External dependencies, other epics, or blockers
+
+  - type: dropdown
+    id: target_sprint
+    attributes:
+      label: Target Sprint
+      options:
+        - Sprint 1
+        - Sprint 2
+        - Sprint 3
+        - Backlog (unscheduled)
